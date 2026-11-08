@@ -1,0 +1,155 @@
+{
+ "batch": 32,
+ "items": [
+  {
+   "R": "R001",
+   "lib": "B",
+   "struct": "BOTH",
+   "lines": 238,
+   "parts": 11,
+   "folder": "1860-1914：《Learning to Consume Early Department Stores and the Shaping of the Mo",
+   "report": "02-文献解析\\book-reports\\1860-1914：《Learning to Consume Early Department Stores and the Shaping of the Mo\\分析报告.md",
+   "dir": "02-文献解析\\book-reports\\1860-1914：《Learning to Consume Early Department Stores and the Shaping of the Mo"
+  },
+  {
+   "R": "R204",
+   "lib": "B",
+   "struct": "DIR",
+   "lines": 139,
+   "parts": 10,
+   "folder": "Jeffrey Auerbach：《The Great Exhibition of 1851 A Nation on Display》",
+   "report": "02-文献解析\\book-reports\\Jeffrey Auerbach：《The Great Exhibition of 1851 A Nation on Display》\\分析报告\\00_整体分析报告.md",
+   "dir": "02-文献解析\\book-reports\\Jeffrey Auerbach：《The Great Exhibition of 1851 A Nation on Display》"
+  },
+  {
+   "R": "R260",
+   "lib": "B",
+   "struct": "DIR",
+   "lines": 181,
+   "parts": 11,
+   "folder": "Kevin Lynch：《The Image of the City》，1960",
+   "report": "02-文献解析\\book-reports\\Kevin Lynch：《The Image of the City》，1960\\分析报告\\00_整体分析报告.md",
+   "dir": "02-文献解析\\book-reports\\Kevin Lynch：《The Image of the City》，1960"
+  },
+  {
+   "R": "R262",
+   "lib": "B",
+   "struct": "BOTH",
+   "lines": 90,
+   "parts": 5,
+   "folder": "Kjetil Fallan：《Design History Understanding Theory and Method》",
+   "report": "02-文献解析\\book-reports\\Kjetil Fallan：《Design History Understanding Theory and Method》\\分析报告.md",
+   "dir": "02-文献解析\\book-reports\\Kjetil Fallan：《Design History Understanding Theory and Method》"
+  },
+  {
+   "R": "R263",
+   "lib": "B",
+   "struct": "DIR",
+   "lines": 89,
+   "parts": 12,
+   "folder": "Klaus Krippendorff：《The Semantic Turn A New Foundation For Design》",
+   "report": "02-文献解析\\book-reports\\Klaus Krippendorff：《The Semantic Turn A New Foundation For Design》\\分析报告\\00_整体分析报告.md",
+   "dir": "02-文献解析\\book-reports\\Klaus Krippendorff：《The Semantic Turn A New Foundation For Design》"
+  },
+  {
+   "R": "R264",
+   "lib": "B",
+   "struct": "DIR",
+   "lines": 112,
+   "parts": 17,
+   "folder": "Kurt Koffka：《Principles of Gestalt Psychology》",
+   "report": "02-文献解析\\book-reports\\Kurt Koffka：《Principles of Gestalt Psychology》\\分析报告\\00_整体分析报告.md",
+   "dir": "02-文献解析\\book-reports\\Kurt Koffka：《Principles of Gestalt Psychology》"
+  },
+  {
+   "R": "R266",
+   "lib": "B",
+   "struct": "DIR",
+   "lines": 100,
+   "parts": 13,
+   "folder": "Langdon Winner：《The Whale and the Reactor A Search for Limits in an Age of High Technology, Second Edition》，1986",
+   "report": "02-文献解析\\book-reports\\Langdon Winner：《The Whale and the Reactor A Search for Limits in an Age of High Technology, Second Edition》，1986\\分析报告\\00_整体分析报告.md",
+   "dir": "02-文献解析\\book-reports\\Langdon Winner：《The Whale and the Reactor A Search for Limits in an Age of High Technology, Second Edition》，1986"
+  },
+  {
+   "R": "R267",
+   "lib": "B",
+   "struct": "DIR",
+   "lines": 63,
+   "parts": 11,
+   "folder": "Lars Hallnäs Johan Redström：《Slow Technology – Designing for Reflection》",
+   "report": "02-文献解析\\book-reports\\Lars Hallnäs Johan Redström：《Slow Technology – Designing for Reflection》\\分析报告\\00_整体分析报告.md",
+   "dir": "02-文献解析\\book-reports\\Lars Hallnäs Johan Redström：《Slow Technology – Designing for Reflection》"
+  },
+  {
+   "R": "R269",
+   "lib": "B",
+   "struct": "DIR",
+   "lines": 172,
+   "parts": 9,
+   "folder": "Lawson, Bryan; Dorst, Kees：Design Expertise, 2009",
+   "report": "02-文献解析\\book-reports\\Lawson, Bryan; Dorst, Kees：Design Expertise, 2009\\分析报告\\00_整体分析报告.md",
+   "dir": "02-文献解析\\book-reports\\Lawson, Bryan; Dorst, Kees：Design Expertise, 2009"
+  },
+  {
+   "R": "R270",
+   "lib": "B",
+   "struct": "DIR",
+   "lines": 132,
+   "parts": 16,
+   "folder": "Lawson, Bryan：How Designers Think：The Design Process Demystified, 2005",
+   "report": "02-文献解析\\book-reports\\Lawson, Bryan：How Designers Think：The Design Process Demystified, 2005\\分析报告\\00_整体分析报告.md",
+   "dir": "02-文献解析\\book-reports\\Lawson, Bryan：How Designers Think：The Design Process Demystified, 2005"
+  },
+  {
+   "R": "R271",
+   "lib": "B",
+   "struct": "DIR",
+   "lines": 140,
+   "parts": 9,
+   "folder": "Lears, T. J. Jackson：《No place of grace antimodernism and the transformation of American culture, 1880-1920》",
+   "report": "02-文献解析\\book-reports\\Lears, T. J. Jackson：《No place of grace antimodernism and the transformation of American culture, 1880-1920》\\分析报告\\00_整体分析报告.md",
+   "dir": "02-文献解析\\book-reports\\Lears, T. J. Jackson：《No place of grace antimodernism and the transformation of American culture, 1880-1920》"
+  },
+  {
+   "R": "R272",
+   "lib": "B",
+   "struct": "DIR",
+   "lines": 217,
+   "parts": 83,
+   "folder": "Lees-Maffei, Grace; Houze, Rebecca (eds.)：The Design History Reader, 2010",
+   "report": "02-文献解析\\book-reports\\Lees-Maffei, Grace; Houze, Rebecca (eds.)：The Design History Reader, 2010\\分析报告\\00_整体分析报告.md",
+   "dir": "02-文献解析\\book-reports\\Lees-Maffei, Grace; Houze, Rebecca (eds.)：The Design History Reader, 2010"
+  },
+  {
+   "R": "R273",
+   "lib": "B",
+   "struct": "DIR",
+   "lines": 135,
+   "parts": 9,
+   "folder": "Lev Manovich：《Software Takes Command》",
+   "report": "02-文献解析\\book-reports\\Lev Manovich：《Software Takes Command》\\分析报告\\00_整体分析报告.md",
+   "dir": "02-文献解析\\book-reports\\Lev Manovich：《Software Takes Command》"
+  },
+  {
+   "R": "R274",
+   "lib": "B",
+   "struct": "DIR",
+   "lines": 166,
+   "parts": 15,
+   "folder": "Linda Parry：《William Morris and the Arts and Crafts Movement a design source book》",
+   "report": "02-文献解析\\book-reports\\Linda Parry：《William Morris and the Arts and Crafts Movement a design source book》\\分析报告\\00_整体分析报告.md",
+   "dir": "02-文献解析\\book-reports\\Linda Parry：《William Morris and the Arts and Crafts Movement a design source book》"
+  },
+  {
+   "R": "R275",
+   "lib": "B",
+   "struct": "DIR",
+   "lines": 365,
+   "parts": 20,
+   "folder": "Lissitzky, El; Arp, Hans (eds.)：Die Kunstismen = The Isms of Art, 1990",
+   "report": "02-文献解析\\book-reports\\Lissitzky, El; Arp, Hans (eds.)：Die Kunstismen = The Isms of Art, 1990\\分析报告\\00_整体分析报告.md",
+   "dir": "02-文献解析\\book-reports\\Lissitzky, El; Arp, Hans (eds.)：Die Kunstismen = The Isms of Art, 1990"
+  }
+ ]
+}

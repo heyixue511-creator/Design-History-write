@@ -1,0 +1,155 @@
+{
+ "batch": 35,
+ "items": [
+  {
+   "R": "R316",
+   "lib": "B",
+   "struct": "DIR",
+   "lines": 162,
+   "parts": 55,
+   "folder": "Morris, William (printer); Chaucer, Geoffrey：The Works of Geoffrey Chaucer Now Newly Imprinted, 1896",
+   "report": "02-文献解析\\book-reports\\Morris, William (printer); Chaucer, Geoffrey：The Works of Geoffrey Chaucer Now Newly Imprinted, 1896\\分析报告\\00_整体分析报告.md",
+   "dir": "02-文献解析\\book-reports\\Morris, William (printer); Chaucer, Geoffrey：The Works of Geoffrey Chaucer Now Newly Imprinted, 1896"
+  },
+  {
+   "R": "R317",
+   "lib": "B",
+   "struct": "DIR",
+   "lines": 242,
+   "parts": 7,
+   "folder": "Morris, William：Hopes and Fears for Art, 1882",
+   "report": "02-文献解析\\book-reports\\Morris, William：Hopes and Fears for Art, 1882\\分析报告\\00_整体分析报告.md",
+   "dir": "02-文献解析\\book-reports\\Morris, William：Hopes and Fears for Art, 1882"
+  },
+  {
+   "R": "R319",
+   "lib": "B",
+   "struct": "DIR",
+   "lines": 97,
+   "parts": 10,
+   "folder": "Muthesius, Hermann：The English House, 1979",
+   "report": "02-文献解析\\book-reports\\Muthesius, Hermann：The English House, 1979\\分析报告\\00_整体分析报告.md",
+   "dir": "02-文献解析\\book-reports\\Muthesius, Hermann：The English House, 1979"
+  },
+  {
+   "R": "R321",
+   "lib": "B",
+   "struct": "DIR",
+   "lines": 187,
+   "parts": 8,
+   "folder": "Niedderer：《Designing Mindful Interaction The Category of Performative Object》",
+   "report": "02-文献解析\\book-reports\\Niedderer：《Designing Mindful Interaction The Category of Performative Object》\\分析报告\\00_整体分析报告.md",
+   "dir": "02-文献解析\\book-reports\\Niedderer：《Designing Mindful Interaction The Category of Performative Object》"
+  },
+  {
+   "R": "R322",
+   "lib": "B",
+   "struct": "DIR",
+   "lines": 154,
+   "parts": 12,
+   "folder": "Nielsen：《Designing Web usability》",
+   "report": "02-文献解析\\book-reports\\Nielsen：《Designing Web usability》\\分析报告\\00_整体分析报告.md",
+   "dir": "02-文献解析\\book-reports\\Nielsen：《Designing Web usability》"
+  },
+  {
+   "R": "R323",
+   "lib": "B",
+   "struct": "DIR",
+   "lines": 223,
+   "parts": 10,
+   "folder": "Nigel Cross：《Design Thinking Understanding How Designers Think and Work》",
+   "report": "02-文献解析\\book-reports\\Nigel Cross：《Design Thinking Understanding How Designers Think and Work》\\分析报告\\00_整体分析报告.md",
+   "dir": "02-文献解析\\book-reports\\Nigel Cross：《Design Thinking Understanding How Designers Think and Work》"
+  },
+  {
+   "R": "R325",
+   "lib": "B",
+   "struct": "DIR",
+   "lines": 337,
+   "parts": 15,
+   "folder": "Nikolaus Pevsner：《Studies in Art, Architecture, and Design Victorian and After》",
+   "report": "02-文献解析\\book-reports\\Nikolaus Pevsner：《Studies in Art, Architecture, and Design Victorian and After》\\分析报告\\00_整体分析报告.md",
+   "dir": "02-文献解析\\book-reports\\Nikolaus Pevsner：《Studies in Art, Architecture, and Design Victorian and After》"
+  },
+  {
+   "R": "R326",
+   "lib": "B",
+   "struct": "DIR",
+   "lines": 124,
+   "parts": 19,
+   "folder": "None：《China design now , None》",
+   "report": "02-文献解析\\book-reports\\None：《China design now , None》\\分析报告\\00_整体分析报告.md",
+   "dir": "02-文献解析\\book-reports\\None：《China design now , None》"
+  },
+  {
+   "R": "R327",
+   "lib": "B",
+   "struct": "DIR",
+   "lines": 136,
+   "parts": 14,
+   "folder": "Objects of desire ： design and society since 1750 -- Forty, Adrian, 1948- -- New",
+   "report": "02-文献解析\\book-reports\\Objects of desire ： design and society since 1750 -- Forty, Adrian, 1948- -- New\\分析报告\\00_整体分析报告.md",
+   "dir": "02-文献解析\\book-reports\\Objects of desire ： design and society since 1750 -- Forty, Adrian, 1948- -- New"
+  },
+  {
+   "R": "R328",
+   "lib": "B",
+   "struct": "DIR",
+   "lines": 152,
+   "parts": 12,
+   "folder": "Olins：《Corporate identity making business strategy visible through design》",
+   "report": "02-文献解析\\book-reports\\Olins：《Corporate identity making business strategy visible through design》\\分析报告\\00_整体分析报告.md",
+   "dir": "02-文献解析\\book-reports\\Olins：《Corporate identity making business strategy visible through design》"
+  },
+  {
+   "R": "R329",
+   "lib": "B",
+   "struct": "DIR",
+   "lines": 314,
+   "parts": 6,
+   "folder": "Oscar Lovell Triggs：《Arts Crafts Movement》",
+   "report": "02-文献解析\\book-reports\\Oscar Lovell Triggs：《Arts Crafts Movement》\\分析报告\\00_整体分析报告.md",
+   "dir": "02-文献解析\\book-reports\\Oscar Lovell Triggs：《Arts Crafts Movement》"
+  },
+  {
+   "R": "R330",
+   "lib": "B",
+   "struct": "DIR",
+   "lines": 153,
+   "parts": 16,
+   "folder": "Otl Aicher：《The World as Design》，1991",
+   "report": "02-文献解析\\book-reports\\Otl Aicher：《The World as Design》，1991\\分析报告\\00_整体分析报告.md",
+   "dir": "02-文献解析\\book-reports\\Otl Aicher：《The World as Design》，1991"
+  },
+  {
+   "R": "R331",
+   "lib": "B",
+   "struct": "DIR",
+   "lines": 162,
+   "parts": 23,
+   "folder": "Owen Jones：《The Grammar of Ornament》",
+   "report": "02-文献解析\\book-reports\\Owen Jones：《The Grammar of Ornament》\\分析报告\\00_整体分析报告.md",
+   "dir": "02-文献解析\\book-reports\\Owen Jones：《The Grammar of Ornament》"
+  },
+  {
+   "R": "R332",
+   "lib": "B",
+   "struct": "DIR",
+   "lines": 338,
+   "parts": 8,
+   "folder": "Paris—the Capital of the Nineteenth Century",
+   "report": "02-文献解析\\book-reports\\Paris—the Capital of the Nineteenth Century\\分析报告\\00_整体分析报告.md",
+   "dir": "02-文献解析\\book-reports\\Paris—the Capital of the Nineteenth Century"
+  },
+  {
+   "R": "R333",
+   "lib": "B",
+   "struct": "DIR",
+   "lines": 131,
+   "parts": 11,
+   "folder": "Parthasarathi, Prasannan：Why Europe Grew Rich and Asia Did Not：Global Economic Divergence, 1600-1850, 2011",
+   "report": "02-文献解析\\book-reports\\Parthasarathi, Prasannan：Why Europe Grew Rich and Asia Did Not：Global Economic Divergence, 1600-1850, 2011\\分析报告\\00_整体分析报告.md",
+   "dir": "02-文献解析\\book-reports\\Parthasarathi, Prasannan：Why Europe Grew Rich and Asia Did Not：Global Economic Divergence, 1600-1850, 2011"
+  }
+ ]
+}

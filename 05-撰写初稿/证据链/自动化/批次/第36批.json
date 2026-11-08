@@ -1,0 +1,155 @@
+{
+ "batch": 36,
+ "items": [
+  {
+   "R": "R335",
+   "lib": "B",
+   "struct": "BOTH",
+   "lines": 76,
+   "parts": 15,
+   "folder": "Paul B. Niell, Stacie G. Widdifield：《Buen Gusto and Classicism in the Visual Cultures of Latin America, 1780-1910》",
+   "report": "02-文献解析\\book-reports\\Paul B. Niell, Stacie G. Widdifield：《Buen Gusto and Classicism in the Visual Cultures of Latin America, 1780-1910》\\分析报告.md",
+   "dir": "02-文献解析\\book-reports\\Paul B. Niell, Stacie G. Widdifield：《Buen Gusto and Classicism in the Visual Cultures of Latin America, 1780-1910》"
+  },
+  {
+   "R": "R336",
+   "lib": "B",
+   "struct": "DIR",
+   "lines": 173,
+   "parts": 13,
+   "folder": "Paul Greenhalgh (ed.)：《Modernism in Design》，1990",
+   "report": "02-文献解析\\book-reports\\Paul Greenhalgh (ed.)：《Modernism in Design》，1990\\分析报告\\00_整体分析报告.md",
+   "dir": "02-文献解析\\book-reports\\Paul Greenhalgh (ed.)：《Modernism in Design》，1990"
+  },
+  {
+   "R": "R337",
+   "lib": "B",
+   "struct": "BOTH",
+   "lines": 279,
+   "parts": 32,
+   "folder": "Paul Greenhalgh：《Art Nouveau 1890-1914》",
+   "report": "02-文献解析\\book-reports\\Paul Greenhalgh：《Art Nouveau 1890-1914》\\分析报告.md",
+   "dir": "02-文献解析\\book-reports\\Paul Greenhalgh：《Art Nouveau 1890-1914》"
+  },
+  {
+   "R": "R338",
+   "lib": "B",
+   "struct": "BOTH",
+   "lines": 136,
+   "parts": 10,
+   "folder": "Paul Greenhalgh：《Ephemeral Vistas The Expositions Universelles, Great Exhibition",
+   "report": "02-文献解析\\book-reports\\Paul Greenhalgh：《Ephemeral Vistas The Expositions Universelles, Great Exhibition\\分析报告.md",
+   "dir": "02-文献解析\\book-reports\\Paul Greenhalgh：《Ephemeral Vistas The Expositions Universelles, Great Exhibition"
+  },
+  {
+   "R": "R339",
+   "lib": "B",
+   "struct": "BOTH",
+   "lines": 76,
+   "parts": 7,
+   "folder": "Paul Klee：《Pedagogical Sketchbook》，1925",
+   "report": "02-文献解析\\book-reports\\Paul Klee：《Pedagogical Sketchbook》，1925\\分析报告.md",
+   "dir": "02-文献解析\\book-reports\\Paul Klee：《Pedagogical Sketchbook》，1925"
+  },
+  {
+   "R": "R340",
+   "lib": "B",
+   "struct": "BOTH",
+   "lines": 119,
+   "parts": 27,
+   "folder": "Paul Klee：《The Thinking Eye The Notebooks of Paul Klee》，Jürg Spiller (ed.)，1961",
+   "report": "02-文献解析\\book-reports\\Paul Klee：《The Thinking Eye The Notebooks of Paul Klee》，Jürg Spiller (ed.)，1961\\分析报告.md",
+   "dir": "02-文献解析\\book-reports\\Paul Klee：《The Thinking Eye The Notebooks of Paul Klee》，Jürg Spiller (ed.)，1961"
+  },
+  {
+   "R": "R341",
+   "lib": "B",
+   "struct": "BOTH",
+   "lines": 82,
+   "parts": 12,
+   "folder": "Paul Overy：《De Stijl》，1991",
+   "report": "02-文献解析\\book-reports\\Paul Overy：《De Stijl》，1991\\分析报告.md",
+   "dir": "02-文献解析\\book-reports\\Paul Overy：《De Stijl》，1991"
+  },
+  {
+   "R": "R343",
+   "lib": "B",
+   "struct": "BOTH",
+   "lines": 87,
+   "parts": 9,
+   "folder": "Penny Sparke：《A century of design design pioneers of the 20th century》",
+   "report": "02-文献解析\\book-reports\\Penny Sparke：《A century of design design pioneers of the 20th century》\\分析报告.md",
+   "dir": "02-文献解析\\book-reports\\Penny Sparke：《A century of design design pioneers of the 20th century》"
+  },
+  {
+   "R": "R344",
+   "lib": "B",
+   "struct": "BOTH",
+   "lines": 99,
+   "parts": 12,
+   "folder": "Penny Sparke：《An Introduction to Design and Culture 1900 to the Present》",
+   "report": "02-文献解析\\book-reports\\Penny Sparke：《An Introduction to Design and Culture 1900 to the Present》\\分析报告.md",
+   "dir": "02-文献解析\\book-reports\\Penny Sparke：《An Introduction to Design and Culture 1900 to the Present》"
+  },
+  {
+   "R": "R346",
+   "lib": "B",
+   "struct": "BOTH",
+   "lines": 108,
+   "parts": 15,
+   "folder": "Personas, Participatory Design and Product Development An Infrastructure for Engagement",
+   "report": "02-文献解析\\book-reports\\Personas, Participatory Design and Product Development An Infrastructure for Engagement\\分析报告.md",
+   "dir": "02-文献解析\\book-reports\\Personas, Participatory Design and Product Development An Infrastructure for Engagement"
+  },
+  {
+   "R": "R347",
+   "lib": "B",
+   "struct": "BOTH",
+   "lines": 80,
+   "parts": 12,
+   "folder": "Peterson, William S.：The Kelmscott Press：A History of William Morris's Typographical Adventure, 1991",
+   "report": "02-文献解析\\book-reports\\Peterson, William S.：The Kelmscott Press：A History of William Morris's Typographical Adventure, 1991\\分析报告.md",
+   "dir": "02-文献解析\\book-reports\\Peterson, William S.：The Kelmscott Press：A History of William Morris's Typographical Adventure, 1991"
+  },
+  {
+   "R": "R349",
+   "lib": "B",
+   "struct": "BOTH",
+   "lines": 81,
+   "parts": 18,
+   "folder": "Philip Steadman：《The Evolution of Designs Biological Analogy in Architecture and",
+   "report": "02-文献解析\\book-reports\\Philip Steadman：《The Evolution of Designs Biological Analogy in Architecture and\\分析报告.md",
+   "dir": "02-文献解析\\book-reports\\Philip Steadman：《The Evolution of Designs Biological Analogy in Architecture and"
+  },
+  {
+   "R": "R350",
+   "lib": "B",
+   "struct": "BOTH",
+   "lines": 86,
+   "parts": 14,
+   "folder": "Picton, John; Mack, John：《African Textiles Looms, Weaving and Design》",
+   "report": "02-文献解析\\book-reports\\Picton, John; Mack, John：《African Textiles Looms, Weaving and Design》\\分析报告.md",
+   "dir": "02-文献解析\\book-reports\\Picton, John; Mack, John：《African Textiles Looms, Weaving and Design》"
+  },
+  {
+   "R": "R351",
+   "lib": "B",
+   "struct": "BOTH",
+   "lines": 77,
+   "parts": 11,
+   "folder": "Pierre Bourdieu, Richard Nice：《Distinction A Social Critique of the Judgement of Taste》",
+   "report": "02-文献解析\\book-reports\\Pierre Bourdieu, Richard Nice：《Distinction A Social Critique of the Judgement of Taste》\\分析报告.md",
+   "dir": "02-文献解析\\book-reports\\Pierre Bourdieu, Richard Nice：《Distinction A Social Critique of the Judgement of Taste》"
+  },
+  {
+   "R": "R352",
+   "lib": "B",
+   "struct": "BOTH",
+   "lines": 73,
+   "parts": 11,
+   "folder": "Pierre Bourdieu：《Distinction A Social Critique of the Judgement of Taste》，1979",
+   "report": "02-文献解析\\book-reports\\Pierre Bourdieu：《Distinction A Social Critique of the Judgement of Taste》，1979\\分析报告.md",
+   "dir": "02-文献解析\\book-reports\\Pierre Bourdieu：《Distinction A Social Critique of the Judgement of Taste》，1979"
+  }
+ ]
+}
