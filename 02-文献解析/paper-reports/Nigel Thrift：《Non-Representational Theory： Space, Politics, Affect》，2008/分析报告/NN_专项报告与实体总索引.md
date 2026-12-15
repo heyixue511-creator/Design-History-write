@@ -1,6 +1,6 @@
 # NN 专项报告与实体总索引
 
-> 证据基准：`00-paper_clean\Nigel Thrift：《Non-Representational Theory Space, Politics, Affect》，2008_paged_clean.md`，行号以 L### 标注。
+> 证据基准：`00-paper_clean\Nigel Thrift：《Non-Representational Theory： Space, Politics, Affect》，2008_paged_clean.md`，行号以 L### 标注。
 
 ---
 

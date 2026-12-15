@@ -1,7 +1,7 @@
 # NN_专项报告与实体总索引
 ## 《How We Intend to Future: Review of Speculative Everything》（Tonkinwise, 2014）
 
-> 证据基准：源文件 `00-paper_clean\Cameron Tonkinwise：《How We Intend to Future Review of Speculative Everything》，2014_paged_clean.md`（无 _clean.md，行号 L### 以源文件为准）。
+> 证据基准：源文件 `00-paper_clean\Cameron Tonkinwise：《How We Intend to Future： Review of Speculative Everything》，2014_paged_clean.md`（无 _clean.md，行号 L### 以源文件为准）。
 
 ---
 

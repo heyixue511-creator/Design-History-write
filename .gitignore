@@ -1,0 +1,58 @@
+# macOS
+.DS_Store
+._*
+.AppleDouble
+.LSOverride
+.Spotlight-V100
+.Trashes
+.fseventsd
+__MACOSX/
+
+# Windows
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+desktop.ini
+$RECYCLE.BIN/
+
+# Office & Editor temporary / lock files
+~$*
+*.tmp
+*.bak
+*.swp
+*.swo
+*~
+
+# Python & caches
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+.ipynb_checkpoints/
+
+# IDE & AI tool local state (preserve .claude/CLAUDE.md)
+.vscode/
+.idea/
+.workbuddy-ai/
+.cursor/
+.codex/
+.agent/
+
+# Intermediate text-slicing caches under 02-文献解析
+02-文献解析/**/_chunks/
+02-文献解析/**/_work/
+02-文献解析/**/_working/
+02-文献解析/**/_extracted/
+02-文献解析/**/_chapter_texts/
+02-文献解析/**/_chapters/
+02-文献解析/**/_chapters_raw/
+02-文献解析/**/_chapter_content/
+02-文献解析/**/__chapters__/
+02-文献解析/**/_sections/
+02-文献解析/**/temp_chapters/
+02-文献解析/**/chapters_raw/
+02-文献解析/**/extracted_chapters/
+02-文献解析/**/source_texts/
+02-文献解析/**/.ch*_extract.txt
+02-文献解析/**/.ch*_readable.txt
