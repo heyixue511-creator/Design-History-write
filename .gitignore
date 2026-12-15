@@ -15,8 +15,10 @@ Desktop.ini
 desktop.ini
 $RECYCLE.BIN/
 
-# Office & Editor temporary / lock files
+# Office & Editor temporary / lock files (暂不生成或提交 Word 文档)
 ~$*
+*.doc
+*.docx
 *.tmp
 *.bak
 *.swp
